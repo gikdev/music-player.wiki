@@ -1,5 +1,5 @@
 Roadmap:
-x Volume Slider
-- Timers
+- x Volume Slider
+- x Timers
 - Download button
 - Repeat btn
